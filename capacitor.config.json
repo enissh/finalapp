@@ -1,0 +1,10 @@
+{
+  "appId": "com.nstpartners.app",
+  "appName": "NST Partners",
+  "webDir": "www",
+  "server": {
+    "url": "https://clocky-quick-track.lovable.app",
+    "cleartext": true,
+    "allowNavigation": ["clocky-quick-track.lovable.app"]
+  }
+}
